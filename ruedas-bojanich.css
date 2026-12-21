@@ -1005,7 +1005,7 @@ footer .element-footer>div:nth-child(3) .footer-menu-item:nth-last-child(-n+9) {
 footer .element-footer>div:nth-child(3) .footer-menu-item:nth-child(1), footer .element-footer>div:nth-child(3) .footer-menu-item:nth-last-child(9) {
 	position: relative;
 	padding-bottom: 16px;
-	margin-bottom: 34px;
+	margin-bottom: 18px;
 }
 
 footer .element-footer>div:nth-child(3) .footer-menu-item:nth-child(1) .footer-menu-link, footer .element-footer>div:nth-child(3) .footer-menu-item:nth-last-child(9) .footer-menu-link {
