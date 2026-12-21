@@ -993,29 +993,29 @@ footer .element-footer>div:nth-child(3) .footer-menu {
 }
 
 /**/
-footer .element-footer>div:nth-child(3) .footer-menu-item:nth-child(-n+3) {
+footer .element-footer>div:nth-child(3) .footer-menu-item:nth-last-child(n+10) {
 	grid-column: 1;
 }
 
 /**/
-footer .element-footer>div:nth-child(3) .footer-menu-item:nth-child(n+4) {
+footer .element-footer>div:nth-child(3) .footer-menu-item:nth-last-child(-n+9) {
 	grid-column: 2;
 }
 
-footer .element-footer>div:nth-child(3) .footer-menu-item:nth-child(1), footer .element-footer>div:nth-child(3) .footer-menu-item:nth-child(4) {
+footer .element-footer>div:nth-child(3) .footer-menu-item:nth-child(1), footer .element-footer>div:nth-child(3) .footer-menu-item:nth-last-child(9) {
 	position: relative;
 	padding-bottom: 16px;
 	margin-bottom: 34px;
 }
 
-footer .element-footer>div:nth-child(3) .footer-menu-item:nth-child(1) .footer-menu-link, footer .element-footer>div:nth-child(3) .footer-menu-item:nth-child(4) .footer-menu-link {
+footer .element-footer>div:nth-child(3) .footer-menu-item:nth-child(1) .footer-menu-link, footer .element-footer>div:nth-child(3) .footer-menu-item:nth-last-child(9) .footer-menu-link {
 	font-size: 22px;
 	font-weight: 700;
 	color: #fff;
 	pointer-events: none;
 }
 
-footer .element-footer>div:nth-child(3) .footer-menu-item:nth-child(1)::after, footer .element-footer>div:nth-child(3) .footer-menu-item:nth-child(4)::after {
+footer .element-footer>div:nth-child(3) .footer-menu-item:nth-child(1)::after, footer .element-footer>div:nth-child(3) .footer-menu-item:nth-last-child(9)::after {
 	content: "";
 	position: absolute;
 	left: 0;
@@ -1025,17 +1025,17 @@ footer .element-footer>div:nth-child(3) .footer-menu-item:nth-child(1)::after, f
 	background: #e6b410;
 }
 
-footer .element-footer>div:nth-child(3) .footer-menu-item:nth-child(1) .footer-menu-link::before, footer .element-footer>div:nth-child(3) .footer-menu-item:nth-child(4) .footer-menu-link::before, footer .element-footer>div:nth-child(3) .footer-menu-item:nth-child(5) .footer-menu-link::before, footer .element-footer>div:nth-child(3) .footer-menu-item:nth-child(9) .footer-menu-link::before {
+footer .element-footer>div:nth-child(3) .footer-menu-item:nth-child(1) .footer-menu-link::before, footer .element-footer>div:nth-child(3) .footer-menu-item:nth-last-child(9) .footer-menu-link::before, footer .element-footer>div:nth-child(3) .footer-menu-item:nth-last-child(8) .footer-menu-link::before, footer .element-footer>div:nth-child(3) .footer-menu-item:nth-last-child(4) .footer-menu-link::before {
 	content: none;
 }
 
-footer .element-footer>div:nth-child(3) .footer-menu-item:nth-child(5) .footer-menu-link, footer .element-footer>div:nth-child(3) .footer-menu-item:nth-child(9) .footer-menu-link {
+footer .element-footer>div:nth-child(3) .footer-menu-item:nth-last-child(8) .footer-menu-link, footer .element-footer>div:nth-child(3) .footer-menu-item:nth-last-child(4) .footer-menu-link {
 	font-size: 18px;
 	font-weight: 600;
 	color: #fff;
 }
 
-footer .element-footer>div:nth-child(3) .footer-menu-item:nth-child(9) {
+footer .element-footer>div:nth-child(3) .footer-menu-item:nth-last-child(4) {
 	margin-top: 24px;
 }
 
@@ -2848,11 +2848,11 @@ footer .social-icon-rounded svg {
 }
 
 @media (max-width:767px) {
-	footer .element-footer>div:nth-child(3) .footer-menu-item:nth-child(4) {
+	footer .element-footer>div:nth-child(3) .footer-menu-item:nth-last-child(9) {
 		margin-top: 26px;
 	}
 	
-	footer .element-footer>div:nth-child(3) .footer-menu-item:not(:nth-child(1)):not(:nth-child(4)) .footer-menu-link {
+	footer .element-footer>div:nth-child(3) .footer-menu-item:not(:nth-child(1)):not(:nth-last-child(9)) .footer-menu-link {
 		font-size: 15px !important;
 		word-break: break-all;
 	}
@@ -3192,5 +3192,20 @@ footer .contact-info .contact-item>svg>use {
 	
 	.labels-product-slider {
 		left: 9% !important;
+	}
+}
+
+@media (max-width:639px) {
+	.js-related-products .products-section-container {
+		overflow: hidden;
+	}
+
+	.js-swiper-related {
+		width: 150%;
+	}
+
+	.js-swiper-related .swiper-slide {
+		padding: 0 20px;
+		box-sizing: border-box;
 	}
 }
