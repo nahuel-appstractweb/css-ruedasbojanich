@@ -3216,3 +3216,31 @@ footer .contact-info .contact-item>svg>use {
 		box-sizing: border-box;
 	}
 }
+
+@media (max-width:767px) {
+	footer .contact-info .contact-item>svg {
+		align-self: center;
+	}
+}
+
+@media (min-width:992px) {
+	footer .contact-info .contact-item>svg {
+		align-self: center;
+	}
+}
+
+@media (min-width:992px)and (max-width:1199px) {
+	body[class] footer .contact-info .contact-item:nth-last-child(2) .contact-link {
+		line-height: 24.7px;
+	}
+}
+
+@media (min-width:1200px) {
+	footer .contact-info {
+		grid-template-columns: 1fr 1fr auto;
+	}
+	
+	footer .contact-info .contact-item {
+		white-space: nowrap;
+	}
+}
