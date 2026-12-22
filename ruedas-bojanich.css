@@ -3238,7 +3238,8 @@ footer .contact-info .contact-item>svg>use {
 
 @media (min-width:1200px) {
 	footer .contact-info {
-		grid-template-columns: 1fr 1fr auto;
+		grid-template-columns: repeat(3, auto);
+		justify-content: space-between;
 	}
 	
 	footer .contact-info .contact-item {
@@ -3282,6 +3283,7 @@ footer .contact-info .contact-item>svg>use {
 
 @media (min-width:1200px) {
 	.rb-info .rb-info-grid {
-		grid-template-columns: 1fr 1fr auto;
+		grid-template-columns: repeat(3, auto);
+		justify-content: space-between;
 	}
 }
