@@ -1206,11 +1206,11 @@ footer .contact-info .contact-item:nth-child(1)::before {
 	content: "Whatsapp";
 }
 
-footer .contact-info .contact-item:nth-child(2)::before {
+footer .contact-info .contact-item:nth-last-child(2)::before {
 	content: "Email";
 }
 
-footer .contact-info .contact-item:nth-child(3)::before {
+footer .contact-info .contact-item:last-child::before {
 	content: "Ubicación";
 }
 
@@ -1226,7 +1226,14 @@ footer .contact-info .contact-item .contact-link {
 
 footer .contact-info .contact-item:nth-child(1) .contact-link {
 	font-size: 0;
+}
+
+footer .contact-info .contact-item:nth-child(1):nth-last-child(3) .contact-link {
 	pointer-events: none;
+}
+
+footer .contact-info .contact-item:nth-child(2):nth-last-child(3) {
+	display: none;
 }
 
 footer .contact-info .contact-item:nth-child(1) .contact-link::after {
@@ -1234,7 +1241,7 @@ footer .contact-info .contact-item:nth-child(1) .contact-link::after {
 	font-size: 19px;
 }
 
-footer .contact-info .contact-item:nth-child(3)::after {
+footer .contact-info .contact-item:last-child::after {
 	content: "Local físico en Morón & Haedo";
 	grid-column: 2;
 	grid-row: 2;
@@ -2792,7 +2799,7 @@ footer .social-icon-rounded svg {
 		white-space: nowrap;
 	}
 	
-	body[class] footer .contact-info .contact-item:nth-child(2) .contact-link {
+	body[class] footer .contact-info .contact-item:nth-last-child(2) .contact-link {
 		font-size: 16px !important;
 	}
 	
@@ -3090,7 +3097,7 @@ footer .contact-info .contact-item>svg>use {
 }
 
 @media (max-width:991px) {
-	footer .contact-info .contact-item .contact-link, footer .contact-info .contact-item:nth-child(1) .contact-link::after, footer .contact-info .contact-item:nth-child(3)::after {
+	footer .contact-info .contact-item .contact-link, footer .contact-info .contact-item:nth-child(1) .contact-link::after, footer .contact-info .contact-item:last-child::after {
 		font-size: 16px;
 	}
 	
@@ -3123,7 +3130,7 @@ footer .contact-info .contact-item>svg>use {
 		margin-top: 14px;
 	}
 	
-	footer .contact-info .contact-item .contact-link, footer .contact-info .contact-item:nth-child(3)::after {
+	footer .contact-info .contact-item .contact-link, footer .contact-info .contact-item:last-child::after {
 		grid-area: 3/1;
 	}
 	
@@ -3133,7 +3140,7 @@ footer .contact-info .contact-item>svg>use {
 }
 
 @media (max-width:359px) {
-	footer .contact-info .contact-item .contact-link, footer .contact-info .contact-item:nth-child(1) .contact-link::after, footer .contact-info .contact-item:nth-child(3)::after {
+	footer .contact-info .contact-item .contact-link, footer .contact-info .contact-item:nth-child(1) .contact-link::after, footer .contact-info .contact-item:last-child::after {
 		font-size: 14px;
 	}
 	
